@@ -1,0 +1,148 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  background: url("../public/background.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 20px 12px;
+  gap: 25px;
+}
+
+/* HEADER */
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+header > h2 {
+  font-size: clamp(22px, 4vw, 32px);
+  font-weight: 600;
+  color: white;
+  text-align: center;
+}
+
+/* INPUT */
+
+input {
+  height: 45px;
+  width: 100%;
+  max-width: 500px;
+  border: none;
+  border-radius: 12px;
+  padding: 0 15px;
+  outline: none;
+  font-size: 16px;
+}
+
+/* CARD */
+
+.card {
+  width: 100%;
+  max-width: 320px;
+  background: #1f2937;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card-top {
+  background: linear-gradient(135deg, #ff004f, #ff7b00);
+  padding: 20px;
+  text-align: center;
+}
+
+.card-top img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* CARD BODY */
+
+.card-body {
+  padding: 20px;
+  color: white;
+}
+
+.player-name {
+  font-size: clamp(22px, 5vw, 28px);
+  font-weight: bold;
+  margin-bottom: 10px;
+  word-break: break-word;
+}
+
+.team {
+  color: #f59e0b;
+  margin-bottom: 15px;
+  font-size: clamp(14px, 3vw, 16px);
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+  padding: 12px;
+  background: #374151;
+  border-radius: 10px;
+  gap: 10px;
+}
+
+.label {
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.value {
+  font-weight: bold;
+  font-size: 15px;
+  text-align: right;
+}
+
+
+@media (max-width: 480px) {
+  .container {
+    padding: 15px 10px;
+  }
+
+  .card {
+    max-width: 100%;
+  }
+
+  .card-body {
+    padding: 16px;
+  }
+
+  .info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .value {
+    text-align: left;
+  }
+}
